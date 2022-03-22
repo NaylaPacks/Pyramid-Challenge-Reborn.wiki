@@ -1,0 +1,46 @@
+These Are The Mods You Need To Remove
+
+- Bee Better at Bees
+- Better Advancements
+- Better Chat
+- Blur
+- Better FPS
+- Blur
+- Cherished Worlds
+- Client Tweaks
+- Colored Tooltips
+- Controlling
+- Craft Presence
+- Connected Texture Mod
+- Custom Backgrounds
+- Custom Main Menu
+- Ding
+- Ears
+- Equipment Tooltips
+- Fancy Block Particles
+- Fullscreen Windowed
+- Fast Workbench
+- Gib Me Mojang Studio
+- JEI Integration
+- Just Enough Resources
+- Key Wizard
+- Lan UPnP
+- Loading Screens
+- Mad Help
+- Main Menu Scale
+- Mod Name Tooltip
+- More Overlays
+- Mouse Tweaks
+- MP Basic
+- MP Utils
+- No Auto Jump
+- OAuth
+- Pickup Notifier
+- Resource Loader
+- Resource Reloader
+- Smooth Scrolling Everywhere
+- Tip The Scales
+- Toast Control
+- Ungrab Mouse
+- VoxelMap
+
