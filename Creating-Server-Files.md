@@ -34,10 +34,12 @@ These Are The Mods You Need To Remove
 - MP Basic
 - MP Utils
 - No Auto Jump
+- Notes
 - OAuth
 - Pickup Notifier
 - Resource Loader
 - Resource Reloader
+- Shut Up, Model Loader
 - Smooth Scrolling Everywhere
 - Tip The Scales
 - Toast Control
